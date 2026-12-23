@@ -1,12 +1,16 @@
-Check my portfolio [here](https://www.emikinder.dev).
+<a href="https://www.emikinder.dev">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="portrait.png">
+    <img src="portrait.gif" align="right" width="380" alt="Pixel portrait of Emi that turns into the sun of the Argentine flag, the Earth, and a cube, a sphere and a cone">
+  </picture>
+</a>
 
-Some technologies I like to work with:\
-![image](https://img.shields.io/badge/JavaScript-FFFF00?style=for-the-badge&logo=javascript&logoColor=000000)
-![image](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![image](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![image](https://img.shields.io/badge/typescript-000080?style=for-the-badge&logo=typescript&logoColor=white)
-![image](https://img.shields.io/badge/astro-000000?style=for-the-badge&logo=astro&logoColor=red)
-![image](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![image](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![image](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![image](https://img.shields.io/badge/Threejs-ffffff?style=for-the-badge&logo=threedotjs&logoColor=black)
+# I'm Emi, a frontend developer from Argentina.
+
+For 9 years I've built web apps for companies in the US, LATAM and Europe. After work I play with Three.js.
+
+Write me in English, Spanish or Italian.
+
+[emikinder.dev](https://www.emikinder.dev)<br>[LinkedIn](https://www.linkedin.com/in/emiliano-kinderknecht/)
+
+<br clear="right">
