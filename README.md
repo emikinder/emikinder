@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-# I'm Emi, a frontend developer from Argentina.
+### I'm Emi, a frontend developer from Argentina.
 
 For 9 years I've built web apps for companies in the US, LATAM and Europe. After work I play with Three.js.
 
